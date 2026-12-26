@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1932 1932" role="img" aria-label="Steam Library Sorter">
+  <defs><linearGradient id="fond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f354f"/><stop offset="1" stop-color="#0f1620"/></linearGradient>
+  <mask id="bielle"><rect width="1932" height="1932" fill="#fff"/>
+    <g fill="#000"><circle cx="538" cy="394" r="106"/><circle cx="363" cy="569" r="81"/><path d="M432 397L369 488 316 502 160 438V532L283 583 363 640 444 566 535 499z"/></g>
+    <circle cx="538" cy="394" r="60" fill="none" stroke="#fff" stroke-width="20"/><path d="M340 514A60 60 0 1 1 310 594L345 608A41 41 0 0 0 376 528z" fill="#fff"/></mask></defs>
+  <rect width="1932" height="1932" rx="400" fill="url(#fond)"/>
+  <g fill="none" stroke="#e6ebf0" stroke-width="68" stroke-linecap="round"><path d="M447 700V1591A114 114 0 0 0 561 1705H1705M447 1068H1705"/></g>
+  <g fill="#e6ebf0"><circle cx="447" cy="466" r="278" mask="url(#bielle)"/><circle cx="447" cy="1068" r="75"/><circle cx="705" cy="1068" r="75"/><circle cx="705" cy="1705" r="75"/></g>
+  <g fill="#8fd1ff"><path d="M869 1034V670a26 26 0 0 1 26-26h105a26 26 0 0 1 26 26v364zM1460 1034V630a26 26 0 0 1 26-26h105a26 26 0 0 1 26 26v404zM1066 1671V1223a26 26 0 0 1 26-26h105a26 26 0 0 1 26 26v448z"/></g>
+  <g fill="#f4c55a"><path d="M1066 1034V590a26 26 0 0 1 26-26h105a26 26 0 0 1 26 26v444zM1263 1671V1283a26 26 0 0 1 26-26h105a26 26 0 0 1 26 26v388z"/></g>
+  <g fill="#7cc77f"><path d="M1263 1034V690a26 26 0 0 1 26-26h105a26 26 0 0 1 26 26v344zM869 1671V1323a26 26 0 0 1 26-26h105a26 26 0 0 1 26 26v348z"/><rect x="1460" y="1297" width="157" height="359" rx="27" transform="rotate(-13.500 1538 1476)"/></g>
+</svg>
